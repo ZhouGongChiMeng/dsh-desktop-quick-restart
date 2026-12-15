@@ -1,0 +1,3 @@
+- insert:
+    - id: quick-restart
+      name: 'dsh-desktop-quick-restart'

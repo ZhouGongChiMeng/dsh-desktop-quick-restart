@@ -1,0 +1,50 @@
+{
+  "name": "dsh-desktop-quick-restart",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness Desktop: a Restart button next to the title-bar Edit menu, with confirmation and deferral until running tasks finish.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhouGongChiMeng/dsh-desktop-quick-restart.git"
+  },
+  "homepage": "https://github.com/ZhouGongChiMeng/dsh-desktop-quick-restart#readme",
+  "bugs": {
+    "url": "https://github.com/ZhouGongChiMeng/dsh-desktop-quick-restart/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "restart",
+    "desktop",
+    "windows"
+  ],
+  "engines": {
+    "dsh": "^0.2.2-rc.5 || ^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

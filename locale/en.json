@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Quick restart",
+    "description": "Adds a Restart button to the right of the Edit menu in the window title bar. Every click asks for confirmation first, and running tasks postpone the restart until they finish. Windows desktop only.",
+    "detail": "docs/DETAIL.md"
+  }
+}
