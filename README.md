@@ -16,7 +16,7 @@ DeepSeek Harness Desktop: a **Restart** button next to the title-bar *Edit* menu
 要求：DSH 桌面端（Windows），版本 `0.2.2-rc.5` ~ `0.3.x`。
 
 ```sh
-# 从 npm 安装（装进 desktop profile）
+# 从 npm 安装（发布到 npm 后可用）
 dsh plugin --profile desktop add dsh-desktop-quick-restart
 ```
 
